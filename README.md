@@ -4,6 +4,14 @@
 
 ![The band on a wrist](images/band-on-wrist.jpg)
 
+## See it in action
+
+
+
+https://github.com/user-attachments/assets/eef49c67-0b93-4a95-924e-a3a02a74f02c
+
+
+
 ## The problem
 
 Dance is taught by showing: the teacher demonstrates and the class copies. A child who can't see misses which limb to move, in which direction and on which beat. In a big class, a teacher can't guide every child by hand.
